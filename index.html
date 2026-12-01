@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#111713">
+  <title>GTA SA: Upcamera — Demo</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="game">
+    <canvas id="world" aria-label="Игровой мир"></canvas>
+    <header class="topbar">
+      <strong>GTA SA: UPCAMERA</strong>
+      <button id="mode" type="button">Классический</button>
+    </header>
+    <div class="hint" id="hint">Левый стик — движение · RUN — бег · JUMP — прыжок</div>
+    <div class="controls">
+      <div id="stick" class="stick"><div id="nub" class="nub"></div></div>
+      <div class="action-buttons">
+        <button id="run" class="action" type="button">RUN</button>
+        <button id="jump" class="action" type="button">JUMP</button>
+      </div>
+    </div>
+    <div id="loading" class="loading">Загрузка демоверсии…</div>
+  </main>
+  <script type="module" src="./src/game.js"></script>
+</body>
+</html>
